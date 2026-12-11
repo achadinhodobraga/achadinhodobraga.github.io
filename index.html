@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Achadinhos do Braga — vitrine</title>
+<meta name="description" content="Achadinhos da Shopee que valem a pena 🛒 Procure pelo número que aparece no vídeo.">
+<meta property="og:title" content="Achadinhos do Braga">
+<meta property="og:description" content="Achadinhos da Shopee que valem a pena 🛒">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://achadinhodobraga.github.io/">
+<meta property="og:image" content="logo.jpg">
+<meta name="theme-color" content="#3b1a63">
+<link rel="icon" href="logo.jpg">
+<style>
+:root{--roxo:#3b1a63;--roxo2:#5a2a94;--amarelo:#ffc83d;--fundo:#f6f3fb;--texto:#1d1530;--suave:#6b6380}
+*{box-sizing:border-box}
+body{margin:0;font:16px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--fundo);color:var(--texto)}
+header{background:linear-gradient(160deg,var(--roxo),var(--roxo2));color:#fff;padding:28px 16px 64px;text-align:center}
+header img{width:84px;height:84px;border-radius:50%;border:3px solid var(--amarelo);background:#fff}
+h1{margin:10px 0 4px;font-size:1.5rem;letter-spacing:.2px}
+header p{margin:0;opacity:.9}
+.redes{margin-top:10px;display:flex;gap:14px;justify-content:center}
+.redes a{color:var(--amarelo);font-weight:600;text-decoration:none;font-size:.95rem}
+main{max-width:960px;margin:-44px auto 0;padding:0 12px 32px}
+.busca{background:#fff;border-radius:14px;box-shadow:0 6px 20px rgba(59,26,99,.18);padding:10px 12px;display:flex;align-items:center;gap:8px;position:sticky;top:8px;z-index:2}
+.busca input{flex:1;border:0;font-size:1.05rem;padding:8px 4px;outline:none;background:transparent;color:var(--texto)}
+.dica{color:var(--suave);font-size:.9rem;margin:14px 4px 8px}
+ul{list-style:none;margin:0;padding:0;display:grid;gap:12px;grid-template-columns:1fr}
+@media(min-width:640px){ul{grid-template-columns:1fr 1fr}}
+@media(min-width:940px){ul{grid-template-columns:1fr 1fr 1fr}}
+.item a{display:flex;gap:12px;background:#fff;border-radius:14px;padding:10px;text-decoration:none;color:inherit;box-shadow:0 1px 3px rgba(0,0,0,.06);height:100%;border:2px solid transparent;transition:border-color .2s}
+.item:target a,.item.achado a{border-color:var(--amarelo)}
+.foto{position:relative;flex:0 0 112px}
+.foto img,.semfoto{width:112px;height:112px;object-fit:cover;border-radius:10px;background:#eee;display:block}
+.semfoto{display:grid;place-items:center;font-size:2rem}
+.num{position:absolute;left:6px;top:6px;background:var(--roxo);color:var(--amarelo);font-weight:800;font-size:.85rem;padding:2px 8px;border-radius:999px}
+.info{display:flex;flex-direction:column;min-width:0;flex:1}
+h2{font-size:1rem;margin:2px 0 4px;line-height:1.3;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.novo{margin-left:6px;background:var(--amarelo);color:var(--roxo);font-size:.7rem;font-weight:800;padding:1px 6px;border-radius:6px;vertical-align:middle;text-transform:uppercase}
+.preco{margin:0;color:var(--suave);font-size:.92rem}
+.preco b{color:var(--texto);font-size:1.05rem}
+.loja{margin:2px 0 0;color:var(--suave);font-size:.8rem}
+.botao{margin-top:auto;align-self:flex-start;background:var(--roxo);color:#fff;font-weight:700;font-size:.9rem;padding:8px 14px;border-radius:10px}
+.vazio,.nada{background:#fff;border-radius:14px;padding:24px;text-align:center;color:var(--suave)}
+.nada{display:none;margin-top:12px}
+footer{max-width:960px;margin:0 auto;padding:8px 16px 40px;color:var(--suave);font-size:.8rem;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.jpg" alt="Achadinhos do Braga" width="84" height="84">
+  <h1>Achadinhos do Braga</h1>
+  <p>Achadinhos da Shopee que valem a pena 🛒</p>
+  <div class="redes"><a href="https://www.instagram.com/achadinhodobraga/" rel="noopener">Instagram</a><a href="https://www.facebook.com/1447460525125239" rel="noopener">Facebook</a></div>
+</header>
+<main>
+  <label class="busca"><span aria-hidden="true">🔎</span>
+    <input id="q" type="search" inputmode="search" autocomplete="off" placeholder="Digite o número do vídeo ou o nome">
+  </label>
+  <p class="dica">Viu no vídeo? Procure pelo <b>número</b> (nº) que aparece na legenda.</p>
+  <ul id="lista">
+<li class="item" id="1" data-busca="1 whey protein concentrado 1kg 100% soldiers nutrition">
+  <a href="https://s.shopee.com.br/20xinNEpXW" rel="sponsored nofollow noopener">
+    <div class="foto"><img src="https://cf.shopee.com.br/file/br-11134207-7r98o-mcau46lb0eej3e_tn" alt="" loading="lazy" referrerpolicy="no-referrer" width="112" height="112"><span class="num">nº 1</span></div>
+    <div class="info">
+      <h2>Whey Protein Concentrado 1kg 100%<span class="novo">novo</span></h2>
+      <p class="preco">na faixa de <b>R$&nbsp;129,90</b></p><p class="loja">Soldiers Nutrition</p>
+      <span class="botao">Ver na Shopee →</span>
+    </div>
+  </a>
+</li>
+  </ul>
+  <p class="nada" id="nada">Nada com esse número ou nome. Confira o nº na legenda do vídeo 😉</p>
+</main>
+<footer>
+  Links de afiliado: comprando por eles você paga o mesmo e a página ganha uma pequena comissão.
+  Preço e estoque podem mudar na Shopee.<br>Atualizada em 11/12/2026 16:45.
+</footer>
+<script>
+(function(){
+  var q=document.getElementById('q'),itens=[].slice.call(document.querySelectorAll('.item')),nada=document.getElementById('nada');
+  function sem(s){return s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim();}
+  function filtrar(){
+    var t=sem(q.value).replace(/^n[ºo°.]?\s*/,''),vistos=0;
+    itens.forEach(function(li){
+      var ok=!t||(/^\d+$/.test(t)?li.id===t:sem(li.dataset.busca).indexOf(t)>=0);
+      li.style.display=ok?'':'none';li.classList.toggle('achado',!!t&&ok);if(ok)vistos++;
+    });
+    nada.style.display=vistos?'none':'block';
+  }
+  q.addEventListener('input',filtrar);
+  var h=decodeURIComponent(location.hash.slice(1));if(h){q.value=h;filtrar();}
+})();
+</script>
+</body>
+</html>
